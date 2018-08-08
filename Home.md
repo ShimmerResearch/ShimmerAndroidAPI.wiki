@@ -1,6 +1,7 @@
 Welcome to the ShimmerAndroidAPI wiki!
 
 # Examples
+## BluetoothManager Example
 
 # Configuring
 
