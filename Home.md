@@ -14,8 +14,6 @@ These settings still have to be written to the physical device using a command e
 
 **Write** - Modifies the setting on the Shimmer object in code AND writes the setting to the physical Shimmer device
 
-
-
 # Timestamps
 Each ObjectCluster (message) received from the Shimmer devices contains a record of the time when the message or the sample was recorded. These records are known as timestamps.
 
@@ -40,5 +38,16 @@ TIMESTAMP_OFFSET - It is not recommended to use this, as this is used for SD par
 # Configuring
 
 # Streaming
+## Efficient Data Array Example
+This example is only applicable for Shimmer3 devices onwards
+
+It demonstrates the use of the following:
+- New arrays data structure - Switching to using the new arrays data structure reduces the processing load on the Android device, which can benefit packet reception rate, especially on older devices.
+This example demonstrates how to enable the arrays data structure and retrieve data from it.
+- Disabling PC Timestamps -  This improves performance on Android devices, at the cost of slightly less accurate timestamps. 
+When this is disabled, the timestamps will be taken on each full packet received, rather than on each byte received. 
+- CSV file writing
+
+Note that the performance benefits from the above will only be apparent on lower-end or older Android devices.
 
 # Plot Manager
