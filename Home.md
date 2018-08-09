@@ -39,7 +39,7 @@ TIMESTAMP_OFFSET - It is not recommended to use this, as this is used for SD par
 
 # Streaming
 ## Efficient Data Array Example
-This example is only applicable for Shimmer3 devices onwards
+This [example](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/efficientDataArrayExample) is only applicable for Shimmer3 devices onwards
 
 It demonstrates the use of the following:
 - New arrays data structure - Switching to using the new arrays data structure reduces the processing load on the Android device, which can benefit packet reception rate, especially on older devices.
