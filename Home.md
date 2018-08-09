@@ -2,7 +2,7 @@ We apologize for the inconvenience, this wiki is currently under construction
 
 # General Info
 
-### Difference between methods
+## Difference between methods
 In the Android API, you may notice methods with different names, but which appear to perform the same function.
 
 For example, Shimmer.setSamplingRateShimmer(rate) vs Shimmer.writeShimmerAndSensorsSamplingRate(rate)
@@ -14,7 +14,7 @@ These settings still have to be written to the physical device using a command e
 
 **Write** - Modifies the setting on the Shimmer object in code AND writes the setting to the physical Shimmer device
 
-# Timestamps
+## Timestamps
 Each ObjectCluster (message) received from the Shimmer devices contains a record of the time when the message or the sample was recorded. These records are known as timestamps.
 
 Each message can contain multiple types of timestamps, and the differences between each are listed below.
@@ -34,35 +34,6 @@ OFFSET = SYSTEM_TIMESTAMP - TIMESTAMP.
 This ensures that the latency between a Shimmer recording a packet and transmitting it to the Android device is constant and equal to the latency of the first packet received. 
 
 TIMESTAMP_OFFSET - It is not recommended to use this, as this is used for SD parsing.
-
-# Configuring
-The recommended way of configuring a Shimmer devices is via the use of the Bluetooth Manager using clone devices 
-The following are the recommended steps:
-1. Clone the Shimmer device – Note:  a clone is a virtual copy of the Shimmer which you can freely configure without affecting the physical device.
-2. Configure the clone using “set” methods
-3. Generate a Shimmer config for the clone using: AssembleShimmerConfig.generateSingleShimmerConfig();
-4. Write the settings back from the clone to the physical Shimmer device using: 
-
-```java
-BluetoothManagerAndroid.configureShimmer(clone);
-```
- 
-Please see the code below for an example of this:
-```java
-//Step 1)
-Shimmer clone = (Shimmer) shimmer.deepClone();  
-//Step 2)
-clone.setSensorEnabledState(Configuration.Shimmer3.SENSOR_ID.SHIMMER_ANALOG_ACCEL, true);
-clone.setSensorEnabledState(Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_ACCEL, true);
-clone.setSensorEnabledState(Configuration.Shimmer3.SENSOR_ID.SHIMMER_MPU9X50_GYRO, false);
-clone.setSensorEnabledState(Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_MAG, false);
-clone.setShimmerAndSensorsSamplingRate(512);
-clone.setAccelRange(1);
-//Step 3)
-AssembleShimmerConfig.generateSingleShimmerConfig(clone, Configuration.COMMUNICATION_TYPE.BLUETOOTH);
-//Step 4)
-btManager.configureShimmer(clone);
- ```
 
 # Streaming
 ## Efficient Data Array Example
