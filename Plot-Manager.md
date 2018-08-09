@@ -1,1 +1,1 @@
-Plot manager
+The Android Plot Manager is designed for use with **one** XYPlot only.
