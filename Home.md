@@ -34,18 +34,3 @@ OFFSET = SYSTEM_TIMESTAMP - TIMESTAMP.
 This ensures that the latency between a Shimmer recording a packet and transmitting it to the Android device is constant and equal to the latency of the first packet received. 
 
 TIMESTAMP_OFFSET - It is not recommended to use this, as this is used for SD parsing.
-
-# Streaming
-## Efficient Data Array Example
-This [example](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/efficientDataArrayExample) is only applicable for Shimmer3 devices onwards
-
-It demonstrates the use of the following:
-- New arrays data structure - Switching to using the new arrays data structure reduces the processing load on the Android device, which can benefit packet reception rate, especially on older devices.
-This example demonstrates how to enable the arrays data structure and retrieve data from it.
-- Disabling PC Timestamps -  This improves performance on Android devices, at the cost of slightly less accurate timestamps. 
-When this is disabled, the timestamps will be taken on each full packet received, rather than on each byte received. 
-- CSV file writing
-
-Note that the performance benefits from the above will only be apparent on lower-end or older Android devices.
-
-# Plot Manager
