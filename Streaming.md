@@ -11,3 +11,5 @@ When this is disabled, the timestamps will be taken on each full packet received
 - CSV file writing
 
 Note that the performance benefits from the above will only be apparent on lower-end or older Android devices.
+
+Note that there is currently a ~2s delay between receiving the "Device ABCD ready for streaming" Toast message in the Handler and the Shimmer device being actually ready for streaming.
