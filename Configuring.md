@@ -27,3 +27,11 @@ AssembleShimmerConfig.generateSingleShimmerConfig(clone, Configuration.COMMUNICA
 //Step 4)
 btManager.configureShimmer(clone);
  ```
+
+
+# Disabling all device sensors
+See below for an example on how to disable all sensors on a Shimmer device.
+```java
+Integer[] sensorsIDsEnabled = {};
+shimmer.setSensorIdsEnabled(sensorsIDsEnabled);
+```
