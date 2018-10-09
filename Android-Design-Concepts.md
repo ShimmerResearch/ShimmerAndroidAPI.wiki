@@ -1,10 +1,10 @@
-## Android Design Concepts
+# Android Design Concepts
 In this section we go through some basic Android concepts which readers should take note of. Most
 of the information have been taken from http://developer.android.com/develop/index.html and
 condensed where possible to suit the needs of this user guide. For a more in depth view the reader
 should refer to the source.
 
-### Activity and Service
+## Activity and Service
 An [Activity](http://developer.android.com/reference/android/app/Activity.html) is an application component that provides a screen with which users can interact in order
 to do something, such as dial the phone, take a photo, send an email, or view a map. Each activity is
 given a window in which to draw its user interface. The window typically fills the screen, but may be
@@ -62,7 +62,7 @@ A foreground [service](http://developer.android.com/reference/android/app/Servic
 
 
 
-### The Handler
+## The Handler
 
 When a process is created for your application, its main thread is dedicated to running a message
 queue that takes care of managing the top-level application objects (activities, broadcast receivers,
@@ -70,3 +70,7 @@ etc.) and any windows they create. You can create your own threads, and communic
 the main application thread through a Handler. This is done by calling the
 post or sendMessage methods, from your new thread.
 
+Please refer to one of the available examples like the [Bluetooth Manager Example](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/bluetoothManagerExample) for a demonstration on how to use the Handler. 
+
+_Readers should note that while it is safer to use a static handler, for the sake of simplicity many of the examples
+don't._
