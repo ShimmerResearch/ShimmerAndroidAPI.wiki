@@ -70,4 +70,3 @@ etc.) and any windows they create. You can create your own threads, and communic
 the main application thread through a Handler. This is done by calling the
 post or sendMessage methods, from your new thread.
 
-[[images/handler_shimmer.png]]
