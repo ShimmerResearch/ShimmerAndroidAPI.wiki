@@ -39,6 +39,7 @@ executed in the context of an activity BroadcastReceiver or Service to ensure th
 it needs to keep your process around.
 
 ![](https://developer.android.com/images/activity_lifecycle.png)
+
 Figure 13: [Activity Lifecycle](http://developer.android.com/reference/android/app/Activity.html)
 
 Figure 13 shows the lifecycle of an activity. From the flowchart it can be seen that an Application
@@ -58,3 +59,15 @@ It is important to understand when to use a service when designing an Android ap
 Note that services too have a priority lifecycle. Users should note the difference between a foreground service and a background service.
 A foreground [service](http://developer.android.com/reference/android/app/Service.html) is defined as:
 * A started service can use the startForeground(int, Notification) API to put the service in a foreground state, where the system considers it to be something the user is actively aware of and thus not a candidate for killing when low on memory. (It is still theoretically possible for the service to be killed under extreme memory pressure from the current foreground application, but in practice this should not be a concern.)
+
+
+
+### The Handler
+
+When a process is created for your application, its main thread is dedicated to running a message
+queue that takes care of managing the top-level application objects (activities, broadcast receivers,
+etc.) and any windows they create. You can create your own threads, and communicate back with
+the main application thread through a Handler. This is done by calling the
+post or sendMessage methods, from your new thread.
+
+[[images/handler_shimmer.png]]
