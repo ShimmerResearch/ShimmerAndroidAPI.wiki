@@ -12,4 +12,4 @@ When this is disabled, the timestamps will be taken on each full packet received
 
 Note that the performance benefits from the above will only be apparent on lower-end or older Android devices.
 
-Note that there is currently a ~2s delay between receiving the "Device ABCD ready for streaming" Toast message in the Handler and the Shimmer device being actually ready for streaming.
+Note that there is currently a delay, typically between 5-12 seconds, between receiving the "Device ABCD ready for streaming" Toast message in the Handler and the Shimmer device being actually ready for streaming.
