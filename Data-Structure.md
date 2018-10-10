@@ -13,4 +13,9 @@ Through the use of MultiMaps, properties within the data structure can be found 
 information on MultiMaps can be found [here](http://guava-libraries.googlecode.com/svn/tags/release03/javadoc/com/google/common/collect/Multimap.html).
 
 ## Arrays
-The arrays data structure was added as an alternative to the default Multimap data structure, for the purpose of improving packet reception rate performance on lower-end Android devices.
+The arrays data structure was added as an alternative to the default Multimap data structure, for the purpose of improving packet reception rate performance on lower-end Android devices. 
+The arrays data structure is disabled by default, and can be enabled/disabled using the following code:
+
+`shimmer.enableArraysDataStructure(true)`
+
+It is recommended that users only enable this if they are having issues with packet reception rate.
