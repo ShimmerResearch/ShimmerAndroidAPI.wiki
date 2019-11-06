@@ -1,6 +1,8 @@
 We apologize for the inconvenience, this wiki is currently under construction
 
 # General Info
+## Getting Started
+The ShimmerBasicExample is the easiest example to start with.
 
 ## Difference between methods
 In the Android API, you may notice methods with different names, but which appear to perform the same function.
