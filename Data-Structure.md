@@ -19,3 +19,14 @@ The arrays data structure is disabled by default, and can be enabled/disabled us
 `shimmer.enableArraysDataStructure(true)`
 
 It is recommended that users only enable this if they are having issues with packet reception rate.
+
+## Retrieving Data
+`
+Collection<FormatCluster> allFormats = objectCluster.getCollectionOfFormatClusters(Configuration.Shimmer3.ObjectClusterSensorName.TIMESTAMP);
+                        FormatCluster timeStampCluster = ((FormatCluster)ObjectCluster.returnFormatCluster(allFormats,"CAL"));
+                        double timeStampData = timeStampCluster.mData;
+`
+Configuration.Shimmer3.SENSOR_ID.SHIMMER_ANALOG_ACCEL
+Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_ACCEL
+Configuration.Shimmer3.SENSOR_ID.SHIMMER_MPU9X50_GYRO
+Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_MAG
