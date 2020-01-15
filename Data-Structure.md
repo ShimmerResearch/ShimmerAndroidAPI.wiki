@@ -34,7 +34,7 @@ Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_ACCEL
 Configuration.Shimmer3.SENSOR_ID.SHIMMER_MPU9X50_GYRO
 Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_MAG
 ```
-please [see](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/blob/master/ShimmerAndroidInstrumentDriver/shimmerBasicExample/src/main/java/shimmerresearch/com/shimmerbasicexample/MainActivity.java) go to the file Configuration.java which defines the properties below
+please [see](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/blob/master/ShimmerAndroidInstrumentDriver/shimmerBasicExample/src/main/java/shimmerresearch/com/shimmerbasicexample/MainActivity.java), go to the file Configuration.java which defines the properties below
 ```java
 public static String ACCEL_LN_X = SensorKionixAccel.ObjectClusterSensorName.ACCEL_LN_X;
 public static String ACCEL_LN_Y = SensorKionixAccel.ObjectClusterSensorName.ACCEL_LN_Y;
