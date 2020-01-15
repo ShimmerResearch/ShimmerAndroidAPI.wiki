@@ -21,12 +21,32 @@ The arrays data structure is disabled by default, and can be enabled/disabled us
 It is recommended that users only enable this if they are having issues with packet reception rate.
 
 ## Retrieving Data
-`
+```java
 Collection<FormatCluster> allFormats = objectCluster.getCollectionOfFormatClusters(Configuration.Shimmer3.ObjectClusterSensorName.TIMESTAMP);
                         FormatCluster timeStampCluster = ((FormatCluster)ObjectCluster.returnFormatCluster(allFormats,"CAL"));
                         double timeStampData = timeStampCluster.mData;
-`
+```
+
+```java
 Configuration.Shimmer3.SENSOR_ID.SHIMMER_ANALOG_ACCEL
 Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_ACCEL
 Configuration.Shimmer3.SENSOR_ID.SHIMMER_MPU9X50_GYRO
 Configuration.Shimmer3.SENSOR_ID.SHIMMER_LSM303_MAG
+```
+
+```java
+
+			public static String ACCEL_LN_X = SensorKionixAccel.ObjectClusterSensorName.ACCEL_LN_X;
+			public static String ACCEL_LN_Y = SensorKionixAccel.ObjectClusterSensorName.ACCEL_LN_Y;
+			public static String ACCEL_LN_Z = SensorKionixAccel.ObjectClusterSensorName.ACCEL_LN_Z;
+			public static String ACCEL_WR_X = SensorLSM303.ObjectClusterSensorName.ACCEL_WR_X;
+			public static String ACCEL_WR_Y = SensorLSM303.ObjectClusterSensorName.ACCEL_WR_Y;
+			public static String ACCEL_WR_Z= SensorLSM303.ObjectClusterSensorName.ACCEL_WR_Z;
+			public static String MAG_X = SensorLSM303.ObjectClusterSensorName.MAG_X;
+			public static String MAG_Y = SensorLSM303.ObjectClusterSensorName.MAG_Y;
+			public static String MAG_Z = SensorLSM303.ObjectClusterSensorName.MAG_Z;
+			public static String GYRO_X = SensorMPU9X50.ObjectClusterSensorName.GYRO_X;
+			public static String GYRO_Y = SensorMPU9X50.ObjectClusterSensorName.GYRO_Y;
+			public static String GYRO_Z = SensorMPU9X50.ObjectClusterSensorName.GYRO_Z;
+
+```
