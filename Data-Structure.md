@@ -25,7 +25,7 @@ Example [below](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/blob/mas
 ```java
 Collection<FormatCluster> allFormats = objectCluster.getCollectionOfFormatClusters(Configuration.Shimmer3.ObjectClusterSensorName.TIMESTAMP);
 FormatCluster timeStampCluster = ((FormatCluster)ObjectCluster.returnFormatCluster(allFormats,"CAL"));
-                        double timeStampData = timeStampCluster.mData;
+double timeStampData = timeStampCluster.mData;
 ```
 In order to retrieve the data from the sensors below, 
 ```java
