@@ -35,3 +35,12 @@ See below for an example on how to disable all sensors on a Shimmer device.
 Integer[] sensorsIDsEnabled = {};
 shimmer.setSensorIdsEnabled(sensorsIDsEnabled);
 ```
+
+
+# Available configuration options
+The available configuration options are stored in a map in the ShimmerDevice class.
+```java
+shimmer.getConfigOptionsMap();
+```
+
+The available config values and their corresponding mapping to GUI values can be found by inspecting the _mConfigValues_ and _mGuiValues_ variables inside each of the map's values (ConfigOptionDetailsSensor).
