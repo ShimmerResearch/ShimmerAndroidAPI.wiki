@@ -1,4 +1,4 @@
-**Steps to run API examples in Android Studio**
+## Steps to run API examples in Android Studio
 
 1. Import the ShimmerAndroidAPI repository to Android Studio with the Project from Version Control as shown.
 
