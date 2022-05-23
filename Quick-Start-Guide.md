@@ -27,11 +27,11 @@ Example to Connect, Disconnect, Start and Stop streaming to Shimmer3 devices.
 ![image](https://user-images.githubusercontent.com/43565312/169744695-5aa1a197-1866-4979-b3df-ca8ee7ed139c.png)
 ![image](https://user-images.githubusercontent.com/43565312/169744713-61944976-7467-4522-88f0-7fc7ce673a46.png)
 
-**shimmerLegacyExample**
+### shimmerLegacyExample
 
 Similar example to shimmerBasicExample, but for Shimmer2 devices.
 
-**shimmerServiceExample**
+### shimmerServiceExample
 
 Example to Connect, setting device configuration, enable sensors and plot streaming data.
 
@@ -40,26 +40,26 @@ Example to Connect, setting device configuration, enable sensors and plot stream
 ![image](https://user-images.githubusercontent.com/43565312/169745949-e893ed2a-8a8c-4e2a-82a3-e4c4483e0617.png)
 ![image](https://user-images.githubusercontent.com/43565312/169745961-cd1f3c1e-9dc5-48b1-bafb-8d4ac0710da7.png)
 
-**shimmer3DOrientationExample**
+### shimmer3DOrientationExample
 
 Example to connect to Shimmer and visualize the orientation.
 
 ![image](https://user-images.githubusercontent.com/43565312/169745895-221dd42c-e2e2-4035-b635-b1e46cac5c50.png)
 
-**bluetoothManagerExample**
+### bluetoothManagerExample
 
 Example to Connect, setting device configuration, enable sensors, start stop streaming and start stop SD logging.
 
 ![image](https://user-images.githubusercontent.com/43565312/169746047-0aa60e57-6360-4f38-9cea-841c8b5557be.png)
 
-**efficientDataArrayExample**
+### efficientDataArrayExample
 
 Example to Connect, Start and Stop Streaming, and list of data CSV files
 
 ![image](https://user-images.githubusercontent.com/43565312/169746143-a467eb2a-c4c6-4b25-a9bc-812f6577859b.png)
 ![image](https://user-images.githubusercontent.com/43565312/169746159-43a2d135-6a78-49e7-8a1b-a6f60f7d9109.png)
 
-**shimmerConnectionTest**
+### shimmerConnectionTest
 
 Example to run sensor connection test.
 
