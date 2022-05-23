@@ -33,7 +33,7 @@ Similar example to shimmerBasicExample, but for Shimmer2 devices.
 
 ### shimmerServiceExample
 
-Example to Connect, setting device configuration, enable sensors and plot streaming data.
+Example to Connect, setting Device Configuration, Enable sensors and Plot streaming data.
 
 ![image](https://user-images.githubusercontent.com/43565312/169745919-db1c5ddd-91b6-414e-8b31-2c937cf9f418.png)
 ![image](https://user-images.githubusercontent.com/43565312/169745930-5b00986e-6a22-4d5d-9ce9-f631ef050f3c.png)
@@ -42,13 +42,13 @@ Example to Connect, setting device configuration, enable sensors and plot stream
 
 ### shimmer3DOrientationExample
 
-Example to connect to Shimmer and visualize the orientation.
+Example to connect to Shimmer and visualize sensor orientation.
 
 ![image](https://user-images.githubusercontent.com/43565312/169745895-221dd42c-e2e2-4035-b635-b1e46cac5c50.png)
 
 ### bluetoothManagerExample
 
-Example to Connect, setting device configuration, enable sensors, start stop streaming and start stop SD logging.
+Example to Connect, setting Device Configuration, Enable sensors, Start Stop Streaming and Start Stop SD logging.
 
 ![image](https://user-images.githubusercontent.com/43565312/169746047-0aa60e57-6360-4f38-9cea-841c8b5557be.png)
 
