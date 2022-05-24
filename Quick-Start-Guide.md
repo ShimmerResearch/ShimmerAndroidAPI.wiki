@@ -16,7 +16,7 @@
 
 4. Gradle files will sync automatically, wait until all files are downloaded.
 
-5. Now, the examples in the list as shown are ready to deploy to the plugged Android devices.
+5. Now, the examples in the list as shown are ready to deploy to the plugged Android devices. If having any problems, please see [FAQ here](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/FAQ).
 
 ![image](https://user-images.githubusercontent.com/43565312/169744063-6bc44148-3e51-43ad-9785-45ef482dcd55.png)
 
