@@ -14,8 +14,6 @@
 
 ![image](https://user-images.githubusercontent.com/43565312/169743749-33018081-7aeb-41ed-8761-76dc25bee204.png)
 
-4. Switch to branch AA-269.
-
 5. Gradle files will sync automatically, wait until all files are downloaded.
 
 7. Run and deploy ShimmerServiceExample on your Android device. If having any problems, please see [FAQ here](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/FAQ).
@@ -32,6 +30,9 @@
 
 ![streaming](https://user-images.githubusercontent.com/87511087/172750105-9c3a6968-5310-474b-971d-48f41528a2de.JPEG)
 
-11. Run data sync. After the data sync is completed, note the bin file directory
+11. Run data sync. After the data sync is completed. A bin file is being created at the directory
 
 ![bin file path](https://user-images.githubusercontent.com/87511087/172750119-ff4629c0-e891-47f8-af45-5999ac9f1128.JPEG)
+
+![image](https://user-images.githubusercontent.com/87511087/172763902-30d105ea-88c5-40d1-b4ae-8d7a46537002.png)
+
