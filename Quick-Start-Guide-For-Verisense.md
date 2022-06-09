@@ -36,3 +36,7 @@
 
 ![image](https://user-images.githubusercontent.com/87511087/172763902-30d105ea-88c5-40d1-b4ae-8d7a46537002.png)
 
+12. The binary file can be parsed using this [file parser](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE/FileParser)
+
+![file parser](https://user-images.githubusercontent.com/87511087/172771209-d362c30b-86cb-4067-b32d-6310dc0bd943.png)
+
