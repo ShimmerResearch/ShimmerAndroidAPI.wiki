@@ -14,29 +14,31 @@
 
 ![image](https://user-images.githubusercontent.com/43565312/169743749-33018081-7aeb-41ed-8761-76dc25bee204.png)
 
+4. Switch to branch AA-269.
+
 5. Gradle files will sync automatically, wait until all files are downloaded.
 
-7. Run and deploy ShimmerServiceExample on your Android device. If having any problems, please see [FAQ here](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/FAQ).
+6. Run and deploy ShimmerServiceExample on your Android device. If having any problems, please see [FAQ here](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/FAQ).
 
 ![image](https://user-images.githubusercontent.com/87511087/172751061-51524e36-3e50-47c3-87a9-1b9bc48f454e.png)
 
-8. Connect to a Verisense device (Only paired devices can be connected)
+7. Connect to a Verisense device (Only paired devices can be connected)
 
 ![paired devices](https://user-images.githubusercontent.com/87511087/172750484-96f55501-e1f8-435d-83ba-ca4066007138.JPEG)
 
-9. If the device is not paired, pair it first through the Android Bluetooth settings
+8. If the device is not paired, pair it first through the Android Bluetooth settings
 
-10. Start streaming the selected device
+9. Start streaming the selected device
 
 ![streaming](https://user-images.githubusercontent.com/87511087/172750105-9c3a6968-5310-474b-971d-48f41528a2de.JPEG)
 
-11. Run data sync. After the data sync is completed. A bin file is being created at the directory
+10. Run data sync. After the data sync is completed. A bin file is being created at the directory
 
 ![bin file path](https://user-images.githubusercontent.com/87511087/172750119-ff4629c0-e891-47f8-af45-5999ac9f1128.JPEG)
 
 ![image](https://user-images.githubusercontent.com/87511087/172763902-30d105ea-88c5-40d1-b4ae-8d7a46537002.png)
 
-12. The binary file can be parsed using this [file parser](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE/FileParser)
+11. The binary file can be parsed using this [file parser](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE/FileParser)
 
 ![file parser](https://user-images.githubusercontent.com/87511087/172771209-d362c30b-86cb-4067-b32d-6310dc0bd943.png)
 
