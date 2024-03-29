@@ -1,5 +1,20 @@
 
 # Streaming
+
+## Packet Reception Rate
+
+There are two ways to retrieve the packet reception rate one is via the object cluster:-
+
+```
+Collection<FormatCluster> allFormatsPRR = objectCluster.getCollectionOfFormatClusters(Configuration.Shimmer3.ObjectClusterSensorName.PACKET_RECEPTION_RATE_OVERALL);
+FormatCluster prrCluster = ((FormatCluster)ObjectCluster.returnFormatCluster(allFormatsPRR,"CAL"));
+double PRR = prrCluster.mData;
+Log.i(LOG_TAG, "Packet Reception Rate: " + PRR);
+```
+the second way is through the use of the method
+getPacketReceptionRateOverall
+
+
 ## Efficient Data Array Example
 This [example](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/efficientDataArrayExample) is only applicable for Shimmer3 devices onwards. Its main purpose is to demonstrate settings for optimal packet reception rate on lower-end Android devices.
 
