@@ -15,4 +15,5 @@ If a java.lang.OutOfMemoryError occurs while attempting to build any of the Andr
 Try setting the IDE and Gradle heap size settings in the Android Studio settings to the maximum available.
 This can be found in File -> Settings, by searching for "Memory Settings".
 
+![image](https://github.com/user-attachments/assets/17974b39-44a9-4f16-aa2d-5846ee38ee0b)
 
