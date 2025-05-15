@@ -1,5 +1,5 @@
 # Bluetooth Advertising ID
-For most use cases we currently advice using Shimmer3R-XXXX-BT, we reserve Shimmer3R-XXXX-BLE, for Bluetooth Low Energy (communication).
+For all use cases we currently advice using Shimmer3R-XXXX-BT, we reserve Shimmer3R-XXXX-BLE, for Bluetooth Low Energy (communication).
 
 ![image](https://github.com/user-attachments/assets/c978562f-2c88-4eac-bf2a-bacd1860917d)
 
