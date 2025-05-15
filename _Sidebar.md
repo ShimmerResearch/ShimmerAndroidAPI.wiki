@@ -11,6 +11,10 @@
 [Plot Manager](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Plot-Manager)
 
 [Time Stamps](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Timestamps)
+
+# Shimmer3R
+[Integration Notes](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3R-Integration-Notes)
+
 # Shimmer3
 [Quick Start Guide](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Quick-Start-Guide)
 
@@ -31,9 +35,6 @@
 [Multiple Shimmer Devices](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Multiple-Shimmer-Devices)
 
 [Shimmer3 BLE](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support)
-
-# Shimmer3R
-[Quick Start Guide](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Quick-Start-Guide)
 
 # Verisense
 [Quick Start Guide](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Quick-Start-Guide-For-Verisense)
