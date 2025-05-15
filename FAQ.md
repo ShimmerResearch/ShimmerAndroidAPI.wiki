@@ -17,3 +17,32 @@ This can be found in File -> Settings, by searching for "Memory Settings".
 
 ![image](https://github.com/user-attachments/assets/17974b39-44a9-4f16-aa2d-5846ee38ee0b)
 
+### 3. Common Errors
+- **DexArchiveMergerException** *e.g. ':app:transformDexArchiveWithExternalLibsDexMergerForDebug'.>
+java.lang.RuntimeException: java.lang.RuntimeException:
+com.android.builder.dexing.DexArchiveMergerException: Unable to merge dex*
+
+To resolve this, enable Multidex in your project's build.gradle file:
+```
+android {
+    defaultConfig {
+        ...
+        multiDexEnabled true
+        ...
+    }
+```
+
+- **Errors with buildToolsVersion and/or MultiDex Incremental**
+These options were removed from the build.gradle files as they are unnecessary in the latest version of Android Studio and Gradle Plugin 3.0 and above. Should you encounter issues with these settings, simply add them back in:
+```
+android {
+    ...
+    buildToolsVersion x.x.x
+    
+    dexOptions {
+        incremental true
+    }
+    ...
+
+}
+```
