@@ -32,6 +32,9 @@
 
 [Shimmer3 BLE](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support)
 
+# Shimmer3R
+[Quick Start Guide](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Quick-Start-Guide)
+
 # Verisense
 [Quick Start Guide](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Quick-Start-Guide-For-Verisense)
 
