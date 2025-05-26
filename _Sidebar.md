@@ -5,6 +5,8 @@
 
 [Upgrading to Android X](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Upgrading-to-AndroidX)
 
+[Importing Libraries From Github Packages](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Importing-Library-From-Github-Packages)
+
 # General
 [Data Structure (_ObjectCluster_)](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Data-Structure)
 
