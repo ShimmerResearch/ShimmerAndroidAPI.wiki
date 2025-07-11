@@ -8,6 +8,8 @@
 [Importing Libraries From Github Packages](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Importing-Library-From-Github-Packages)
 
 # General
+[Shimmer3R/3 BLE](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support)
+
 [Data Structure (_ObjectCluster_)](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Data-Structure)
 
 [Plot Manager](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Plot-Manager)
@@ -35,8 +37,6 @@
 [Known Issues](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Known-Issues)
 
 [Multiple Shimmer Devices](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Multiple-Shimmer-Devices)
-
-[Shimmer3 BLE](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support)
 
 # Verisense
 [Quick Start Guide](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Quick-Start-Guide-For-Verisense)
