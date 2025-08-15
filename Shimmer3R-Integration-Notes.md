@@ -8,6 +8,9 @@ Pairing via 1234 key is no longer required for the Shimmer3R. As part of the con
 
 ![image](https://github.com/user-attachments/assets/5f01e1c2-e80c-4b09-953e-20b2a513a096)
 
+# Recommendation
+We recommend BLE be used with the Shimmer3R as we foresee that Bluetooth Classic will slowly be phased out from Bluetooth radios.
+
 # Sensors
 There is a 200G (High G) Accel and a Alt Magnetometer that can be enabled now via Shimmer Capture when using Shimmer3R devices that support it.
 
