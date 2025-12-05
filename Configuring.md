@@ -34,6 +34,10 @@ See below for an example on how to disable all sensors on a Shimmer device.
 ```java
 Integer[] sensorsIDsEnabled = {};
 shimmer.setSensorIdsEnabled(sensorsIDsEnabled);
+
+or 
+
+shimmer.disableAllSensors();
 ```
 
 
