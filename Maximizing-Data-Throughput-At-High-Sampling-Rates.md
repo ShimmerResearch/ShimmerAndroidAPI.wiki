@@ -1,1 +1,1 @@
-https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/efficientDataArrayExample#readme
+https://github.com/ShimmerResearch/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/efficientDataArrayExample#readme

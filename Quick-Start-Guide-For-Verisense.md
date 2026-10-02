@@ -18,7 +18,7 @@
 
 5. Gradle files will sync automatically, wait until all files are downloaded.
 
-6. Run and deploy ShimmerServiceExample on your Android device. If having any problems, please see [FAQ here](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/FAQ).
+6. Run and deploy ShimmerServiceExample on your Android device. If having any problems, please see [FAQ here](https://github.com/ShimmerResearch/ShimmerAndroidAPI/wiki/FAQ).
 
 ![image](https://user-images.githubusercontent.com/87511087/172751061-51524e36-3e50-47c3-87a9-1b9bc48f454e.png)
 
@@ -38,7 +38,7 @@
 
 ![image](https://user-images.githubusercontent.com/87511087/172763902-30d105ea-88c5-40d1-b4ae-8d7a46537002.png)
 
-11. The binary file can be parsed using this [file parser](https://github.com/ShimmerEngineering/Shimmer-C-API/tree/master/ShimmerBLE/FileParser)
+11. The binary file can be parsed using this [file parser](https://github.com/ShimmerResearch/Shimmer-C-API/tree/master/ShimmerBLE/FileParser)
 
 ![file parser](https://user-images.githubusercontent.com/87511087/172771209-d362c30b-86cb-4067-b32d-6310dc0bd943.png)
 

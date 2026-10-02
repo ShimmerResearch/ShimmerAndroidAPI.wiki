@@ -5,7 +5,7 @@ A Shimmer3 with a RN4678 radio and the appropriate [firmware](https://github.com
 A Shimmer3R
 
 # Getting Started
-A good starting point would be the [ShimmerServiceExample/ShimmerCapture](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/shimmerServiceExample), please note to use the following below in the MainActivity
+A good starting point would be the [ShimmerServiceExample/ShimmerCapture](https://github.com/ShimmerResearch/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/shimmerServiceExample), please note to use the following below in the MainActivity
 ```
  public static APP_RELEASE_TYPE appReleaseType = APP_RELEASE_TYPE.INTERNAL;
 ```

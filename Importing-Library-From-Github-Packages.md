@@ -2,7 +2,7 @@ Configure your repositories to include the following:-
 ```
 maven {
          name = "GitHubPackages"
-         url = uri(https://maven.pkg.github.com/ShimmerEngineering/ShimmerAndroidAPI)
+         url = uri(https://maven.pkg.github.com/ShimmerResearch/ShimmerAndroidAPI)
          credentials {
              username = "yourusername"
              password = "yourpwd"
@@ -10,7 +10,7 @@ maven {
      }
 maven {
          name = "GitHubPackages"
-         url = uri(https://maven.pkg.github.com/ShimmerEngineering/Shimmer-Java-Android-API)
+         url = uri(https://maven.pkg.github.com/ShimmerResearch/Shimmer-Java-Android-API)
          credentials {
              username = "yourusername"
              password = "yourpwd"

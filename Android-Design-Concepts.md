@@ -60,7 +60,7 @@ Note that services too have a priority lifecycle. Users should note the differen
 A foreground [service](http://developer.android.com/reference/android/app/Service.html) is defined as:
 * A started service can use the startForeground(int, Notification) API to put the service in a foreground state, where the system considers it to be something the user is actively aware of and thus not a candidate for killing when low on memory. (It is still theoretically possible for the service to be killed under extreme memory pressure from the current foreground application, but in practice this should not be a concern.)
 
-See the [Service Example](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/shimmerServiceExample) for more information on how to use the [ShimmerService](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/blob/master/ShimmerAndroidInstrumentDriver/ShimmerAndroidInstrumentDriver/src/main/java/com/shimmerresearch/android/shimmerService/ShimmerService.java) class in an application.
+See the [Service Example](https://github.com/ShimmerResearch/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/shimmerServiceExample) for more information on how to use the [ShimmerService](https://github.com/ShimmerResearch/ShimmerAndroidAPI/blob/master/ShimmerAndroidInstrumentDriver/ShimmerAndroidInstrumentDriver/src/main/java/com/shimmerresearch/android/shimmerService/ShimmerService.java) class in an application.
 
 
 ## The Handler
@@ -71,7 +71,7 @@ etc.) and any windows they create. You can create your own threads, and communic
 the main application thread through a Handler. This is done by calling the
 post or sendMessage methods, from your new thread.
 
-Please refer to one of the available examples like the [Bluetooth Manager Example](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/bluetoothManagerExample) for a demonstration on how to use the Handler. 
+Please refer to one of the available examples like the [Bluetooth Manager Example](https://github.com/ShimmerResearch/ShimmerAndroidAPI/tree/master/ShimmerAndroidInstrumentDriver/bluetoothManagerExample) for a demonstration on how to use the Handler. 
 
 _Readers should note that while it is safer to use a static handler, for the sake of simplicity many of the examples
 don't._
