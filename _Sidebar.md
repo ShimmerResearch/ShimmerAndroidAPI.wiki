@@ -10,6 +10,8 @@
 # General
 [Shimmer3R/3 BLE](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Shimmer3-Bluetooth-Low-Energy-(BLE)-Support)
 
+[BLE Throughput](https://github.com/ShimmerResearch/ShimmerAndroidAPI/wiki/BLE-Throughput)
+
 [Data Structure (_ObjectCluster_)](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Data-Structure)
 
 [Plot Manager](https://github.com/ShimmerEngineering/ShimmerAndroidAPI/wiki/Plot-Manager)
